@@ -103,3 +103,33 @@ The creator uses stock settings plus the specific changes shared here, as report
 | Top support interface layers | 3 |
 
 Cooling and other unspecified settings are documented in the files. Process speed values are the displayed targets; the filament volumetric limit is recorded separately.
+
+---
+
+## Plastic Smith Cos (Polymaker G-Flex)
+
+**Creator:** [@plastic_smith_cos](https://www.instagram.com/plastic_smith_cos/) on Instagram
+
+**Filament:** Polymaker G-Flex (PETG/TPU hybrid)
+
+**Folder:** [`plastic_smith_cos/`](plastic_smith_cos/)
+
+| File | What it is |
+| --- | --- |
+| [`polymaker-g-flex-filament.json`](plastic_smith_cos/polymaker-g-flex-filament.json) | Filament settings from his G-Flex review Pt. 1: drying, temperature, flow ratio, volumetric limit |
+
+Partial entry from the first part of his review series, to be filled in over time as more settings surface. All credit goes to @plastic_smith_cos. This is a documentary JSON file in the same format as Slades, not a native slicer import. Missing or uncertain settings are documented in the file.
+
+**Key settings**
+
+| Setting | Value |
+| --- | --- |
+| Profile basis | Tuned-down PETG profile, no test prints |
+| Drying | 6 hours (temperature not stated) |
+| Nozzle temperature | ~235 °C the whole way |
+| Flow ratio | 0.98 (Polymaker recommends 1.0–1.02) |
+| Max volumetric speed | 20 mm³/s (Polymaker says up to 24) |
+| Supports | Peel away cleanly without breaking fine detail |
+| First piece print time | ~19 hours, vs 20+ hours in normal PETG |
+
+Printer, bed temperature, layer height, walls, infill and speeds are not established yet.
